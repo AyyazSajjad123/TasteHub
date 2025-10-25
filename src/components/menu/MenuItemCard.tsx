@@ -14,6 +14,7 @@ import type { MenuItem } from '@/lib/types';
 import { useCart } from '@/context/CartContext';
 import { useToast } from '@/hooks/use-toast';
 import { PlusCircle } from 'lucide-react';
+import { Badge } from '@/components/ui/badge';
 
 interface MenuItemCardProps {
   item: MenuItem;
@@ -48,9 +49,19 @@ export function MenuItemCard({ item }: MenuItemCardProps) {
       </CardHeader>
       <CardContent className="pt-6 flex-grow">
         <CardTitle className="text-xl">{item.name}</CardTitle>
-        <CardDescription className="mt-2 h-16">{item.description}</CardDescription>
+        <CardDescription className="mt-2 h-10">{item.description}</CardDescription>
+        {item.allergens && item.allergens.length > 0 && (
+          <div className="flex flex-wrap gap-1 mt-2">
+            <span className="text-xs font-semibold mr-1">Allergens:</span>
+            {item.allergens.map((allergen) => (
+              <Badge key={allergen} variant="outline" className="text-xs">
+                {allergen}
+              </Badge>
+            ))}
+          </div>
+        )}
       </CardContent>
-      <CardFooter className="flex justify-between items-center mt-auto">
+      <CardFooter className="flex justify-between items-center mt-auto pt-4">
         <p className="font-bold text-lg text-primary">${item.price.toFixed(2)}</p>
         <Button onClick={handleAddToCart} size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground">
           <PlusCircle className="mr-2 h-4 w-4" />

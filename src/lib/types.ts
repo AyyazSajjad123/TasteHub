@@ -7,7 +7,7 @@ export interface Addon {
 }
 
 export interface Variant {
-  id: string;
+  id:string;
   name: string;
   priceModifier: number;
 }
@@ -22,6 +22,7 @@ export interface MenuItem {
   category: Category;
   variants?: Variant[];
   addons?: Addon[];
+  allergens?: string[];
 }
 
 export interface CartItem extends MenuItem {

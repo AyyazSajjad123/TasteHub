@@ -34,6 +34,7 @@ export const menuItems: MenuItem[] = [
       { id: 'a1', name: 'Extra Cheese', price: 2 },
       { id: 'a2', name: 'Olives', price: 1.5 },
     ],
+    allergens: ['Gluten', 'Dairy'],
   },
   {
     id: 'burger-classic',
@@ -48,6 +49,7 @@ export const menuItems: MenuItem[] = [
       { id: 'a3', name: 'Add Bacon', price: 2.5 },
       { id: 'a4', name: 'Avocado', price: 2 },
     ],
+    allergens: ['Gluten', 'Dairy'],
   },
   {
     id: 'salad-caesar',
@@ -61,7 +63,8 @@ export const menuItems: MenuItem[] = [
     addons: [
         { id: 'a5', name: 'Grilled Chicken', price: 4 },
         { id: 'a6', name: 'Shrimp', price: 6 },
-    ]
+    ],
+    allergens: ['Dairy', 'Fish'],
   },
   {
     id: 'pasta-carbonara',
@@ -72,6 +75,7 @@ export const menuItems: MenuItem[] = [
     image: findImage('pasta-carbonara').url,
     imageHint: findImage('pasta-carbonara').hint,
     category: 'Main Courses',
+    allergens: ['Gluten', 'Dairy', 'Egg'],
   },
   {
     id: 'tiramisu-dessert',
@@ -82,6 +86,7 @@ export const menuItems: MenuItem[] = [
     image: findImage('tiramisu-dessert').url,
     imageHint: findImage('tiramisu-dessert').hint,
     category: 'Desserts',
+    allergens: ['Gluten', 'Dairy', 'Egg'],
   },
   {
     id: 'lemonade-drink',
@@ -91,6 +96,7 @@ export const menuItems: MenuItem[] = [
     image: findImage('lemonade-drink').url,
     imageHint: findImage('lemonade-drink').hint,
     category: 'Drinks',
+    allergens: [],
   },
    {
     id: 'steak-main',
@@ -101,6 +107,7 @@ export const menuItems: MenuItem[] = [
     image: findImage('steak-main').url,
     imageHint: findImage('steak-main').hint,
     category: 'Main Courses',
+    allergens: [],
   },
   {
     id: 'sushi-rolls',
@@ -111,6 +118,7 @@ export const menuItems: MenuItem[] = [
     image: findImage('sushi-rolls').url,
     imageHint: findImage('sushi-rolls').hint,
     category: 'Main Courses',
+    allergens: ['Gluten', 'Soy', 'Fish', 'Shellfish'],
   },
 ];
 
