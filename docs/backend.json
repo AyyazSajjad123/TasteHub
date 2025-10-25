@@ -1,0 +1,104 @@
+{
+  "entities": {
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the TasteHub application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user."
+        },
+        "username": {
+          "type": "string",
+          "description": "The username of the user."
+        },
+        "role": {
+          "type": "string",
+          "description": "The role of the user (e.g., Customer, Waiter, Kitchen, Manager)."
+        }
+      },
+      "required": [
+        "id",
+        "username",
+        "role"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "User",
+          "schema": {
+            "$ref": "#/backend/entities/User"
+          },
+          "description": "Stores user profile information. The `userId` is the Firebase Authentication UID. The `role` field is used for basic role-based access control.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The Firebase Authentication UID of the user."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/menus/{menuId}",
+        "definition": {
+          "entityName": "Menu",
+          "schema": {
+            "$ref": "#/backend/entities/Menu"
+          },
+          "description": "Stores menu items for the restaurant. Each document represents a menu item with details like name, description, price, and category.",
+          "params": [
+            {
+              "name": "menuId",
+              "description": "The unique identifier for the menu."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/orders/{orderId}",
+        "definition": {
+          "entityName": "Order",
+          "schema": {
+            "$ref": "#/backend/entities/Order"
+          },
+          "description": "Stores order information, including the user who placed the order, the items ordered, and the order status.",
+          "params": [
+            {
+              "name": "orderId",
+              "description": "The unique identifier for the order."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/tables/{tableId}",
+        "definition": {
+          "entityName": "Table",
+          "schema": {
+            "$ref": "#/backend/entities/Table"
+          },
+          "description": "Stores table information, including the table number and status.  This collection is used to track table availability and orders associated with each table.",
+          "params": [
+            {
+              "name": "tableId",
+              "description": "The unique identifier for the table."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "This Firestore structure prioritizes authorization independence and simplifies security rules by denormalizing authorization data. It employs structural segregation to ensure each collection has a homogeneous security posture, making rules more predictable and maintainable. The use of path-based ownership and membership maps provides clear access control mechanisms.\n\nAuthorization Independence:\nUser roles are stored directly in the `/users/{userId}` document, eliminating the need for `get()` calls to determine user privileges in other collections. The `members` map is denormalized into collaborative document, making authorization decisions local and atomic.\n\nQAPs (Rules are not Filters):\nStructural segregation is used to guarantee secure list operations. Private data is stored under user-specific paths (`/users/{userId}/...`), allowing listing only for the user. Collaborative data uses membership models, enabling secure listing based on membership in the relevant document."
+  }
+}
