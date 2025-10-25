@@ -18,7 +18,22 @@ export function initiateAnonymousSignIn(authInstance: Auth): void {
 /** Initiate email/password sign-up (non-blocking). */
 export function initiateEmailSignUp(authInstance: Auth, email: string, password: string): void {
   // CRITICAL: Call createUserWithEmailAndPassword directly. Do NOT use 'await createUserWithEmailAndPassword(...)'.
-  createUserWithEmailAndPassword(authInstance, email, password);
+  createUserWithEmailAndPassword(authInstance, email, password)
+    .catch((error) => {
+      if (error.code === 'auth/email-already-in-use') {
+        toast({
+          variant: 'destructive',
+          title: 'Sign Up Failed',
+          description: 'This email address is already in use. Please try another.',
+        });
+      } else {
+        toast({
+          variant: 'destructive',
+          title: 'An unexpected error occurred.',
+          description: 'Please try again later.',
+        });
+      }
+  });
   // Code continues immediately. Auth state change is handled by onAuthStateChanged listener.
 }
 
