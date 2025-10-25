@@ -7,6 +7,7 @@ import { Button } from '../ui/button';
 import { useUser } from '@/firebase';
 import { UserNav } from '../auth/UserNav';
 import { Skeleton } from '../ui/skeleton';
+import { ThemeToggle } from '../theme/ThemeToggle';
 
 export default function Header() {
   const { user, isUserLoading } = useUser();
@@ -40,8 +41,9 @@ export default function Header() {
             Admin
           </Link>
         </nav>
-        <div className="flex flex-1 items-center justify-end space-x-4">
+        <div className="flex flex-1 items-center justify-end space-x-2">
           <CartIcon />
+          <ThemeToggle />
           {isUserLoading ? (
             <Skeleton className="h-8 w-8 rounded-full" />
           ) : user ? (
