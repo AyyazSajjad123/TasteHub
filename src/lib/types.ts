@@ -1,4 +1,11 @@
-export type Category = 'Appetizers' | 'Main Courses' | 'Desserts' | 'Drinks';
+export type Category =
+  | 'Appetizers'
+  | 'Main Courses'
+  | 'Desserts'
+  | 'Drinks'
+  | 'Pakistani'
+  | 'Indian'
+  | 'Chinese';
 
 export interface Addon {
   id: string;

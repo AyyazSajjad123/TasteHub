@@ -47,6 +47,60 @@
       "description": "Assorted sushi rolls with wasabi and soy sauce.",
       "imageUrl": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzYxMzIyMTcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sushi platter"
+    },
+    {
+      "id": "chicken-biryani",
+      "description": "A flavorful and aromatic chicken biryani with basmati rice.",
+      "imageUrl": "https://images.unsplash.com/photo-1631515243349-e0a756da3515?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlja2VuJTIwYmlyeWFuaXxlbnwwfHx8fDE3MjE4OTI1NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken biryani"
+    },
+    {
+      "id": "chicken-karahi",
+      "description": "Spicy and savory chicken karahi in a traditional wok.",
+      "imageUrl": "https://images.unsplash.com/photo-1668273934394-BCD4a91932b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlja2VuJTIwa2FyYWhpfGVufDB8fHx8MTcyMTg5MjU4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken karahi"
+    },
+    {
+      "id": "seekh-kebab",
+      "description": "Grilled minced meat seekh kebabs on skewers.",
+      "imageUrl": "https://images.unsplash.com/photo-1629812241618-50a31d90ebd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZWVraCUyMGtlYmFifGVufDB8fHx8MTcyMTg5MjYwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seekh kebab"
+    },
+    {
+      "id": "butter-chicken",
+      "description": "Creamy and rich butter chicken curry.",
+      "imageUrl": "https://images.unsplash.com/photo-1631452180519-c084fe236fcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidXR0ZXIlMjBjaGlja2VufGVufDB8fHx8MTcyMTg5MjYzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "butter chicken"
+    },
+    {
+      "id": "palak-paneer",
+      "description": "Indian cottage cheese in a smooth spinach sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1685614533994-6d9941c00983?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYWxhayUyMHBhbmVlcnxlbnwwfHx8fDE3MjE4OTI2NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "palak paneer"
+    },
+    {
+      "id": "samosa-appetizer",
+      "description": "Crispy fried samosas with a savory filling.",
+      "imageUrl": "https://images.unsplash.com/photo-1625220194771-49bdd7a52229?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYW1vYXxlbnwwfHx8fDE3MjE4OTI4MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "samosa appetizer"
+    },
+    {
+      "id": "chicken-manchurian",
+      "description": "Indo-Chinese style chicken manchurian with gravy.",
+      "imageUrl": "https://images.unsplash.com/photo-1678868953682-4c8a2a720857?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlja2VuJTIwbWFuY2h1cmlhbnxlbnwwfHx8fDE3MjE4OTI3MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken manchurian"
+    },
+    {
+      "id": "kung-pao-chicken",
+      "description": "Spicy kung pao chicken stir-fry with peanuts.",
+      "imageUrl": "https://images.unsplash.com/photo-1685937868798-2b81628a4746?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxrdW5nJTIwcGFvJTIwY2hpY2tlbnxlbnwwfHx8fDE3MjE4OTI3Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kung pao"
+    },
+    {
+      "id": "spring-rolls-appetizer",
+      "description": "Crispy vegetable spring rolls with dipping sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1585233152274-c6827c191aa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcHJpbmclMjByb2xsc3xlbnwwfHx8fDE3MjE4OTI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spring rolls"
     }
   ]
 }
