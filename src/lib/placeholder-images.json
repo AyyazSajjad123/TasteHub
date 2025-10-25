@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "pizza-margherita",
+      "description": "A classic Margherita pizza with fresh tomatoes, mozzarella, and basil.",
+      "imageUrl": "https://images.unsplash.com/photo-1680405620826-83b0f0f61b28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYxMzkwMDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "burger-classic",
+      "description": "A juicy beef burger with lettuce, tomato, and our special sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1693915862455-a83d49302acc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwYnVyZ2VyfGVufDB8fHx8MTc2MTM2ODg1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classic burger"
+    },
+    {
+      "id": "salad-caesar",
+      "description": "Crisp romaine lettuce with Caesar dressing, croutons, and parmesan cheese.",
+      "imageUrl": "https://images.unsplash.com/photo-1605291535065-e1d52d2b264a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYWVzYXIlMjBzYWxhZHxlbnwwfHx8fDE3NjEzMzg0NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "caesar salad"
+    },
+    {
+      "id": "pasta-carbonara",
+      "description": "Spaghetti with a creamy egg sauce, pancetta, and black pepper.",
+      "imageUrl": "https://images.unsplash.com/photo-1719250726371-b4076d48ce6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGFzdGElMjBjYXJib25hcmF8ZW58MHx8fHwxNzYxMzAwMDcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta carbonara"
+    },
+    {
+      "id": "tiramisu-dessert",
+      "description": "Classic Italian dessert with coffee-soaked ladyfingers and mascarpone cream.",
+      "imageUrl": "https://images.unsplash.com/photo-1706673050766-bed8d1fa40e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0aXJhbWlzdSUyMHNsaWNlfGVufDB8fHx8MTc2MTM2NjQ3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tiramisu slice"
+    },
+    {
+      "id": "lemonade-drink",
+      "description": "Freshly squeezed lemonade, perfect for a sunny day.",
+      "imageUrl": "https://images.unsplash.com/photo-1585777786465-6718cdebf904?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZW1vbmFkZSUyMGdsYXNzfGVufDB8fHx8MTc2MTMzMTg5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lemonade glass"
+    },
+    {
+      "id": "steak-main",
+      "description": "A perfectly grilled steak served with roasted vegetables.",
+      "imageUrl": "https://images.unsplash.com/photo-1657143372753-53c875693c0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmlsbGVkJTIwc3RlYWt8ZW58MHx8fHwxNzYxMzYyNTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled steak"
+    },
+    {
+      "id": "sushi-rolls",
+      "description": "Assorted sushi rolls with wasabi and soy sauce.",
+      "imageUrl": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzYxMzIyMTcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    }
+  ]
 }
